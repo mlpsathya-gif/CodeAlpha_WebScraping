@@ -1,0 +1,11 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# This repository is a standalone Python scraping script (scrape.py) plus the
+# CSV it produced (books.csv). It has no web framework and no build step, so
+# Netlify publishes the repository files as-is.
+#
+# scrape.py is deliberately NOT run during the build: it crawls an external
+# site page by page and only regenerates books.csv, which is already committed.
+[build]
+  command = ""
+  publish = "."
